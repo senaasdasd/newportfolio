@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senanur Azman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro" class="intro">
+        <div class="intro-inner">
+            <img class="intro-logo" src="logo_transparent.png" alt="SA logo">
+        </div>
+    </div>
+    <div class="page">
+
+        <header class="header">
+            <h1 class="title">SENANUR AZMAN</h1>
+            <p class="subtitle">Mimarlık Öğrencisi - Portfolyo</p>
+        </header>
+
+        <section class="main">
+
+            <div class="photo-wrapper"
+     onmouseenter="expandPhoto()"
+     onmouseleave="shrinkPhoto()">
+
+  <img src="2f0e1684-8ff4-4ca6-9140-9b0e27bc984e.jpg" class="photo" alt="Profil Fotoğrafı">
+
+</div>
+
+
+            <div class="about">
+                <h2>Hakkımda</h2>
+                <p>
+                    Mimar Sinan Güzel Sanatlar Üniversitesinde mimarlık 2. sınıf öğrencisiyim.
+                </p>
+            </div>
+        </section>
+
+        <section class="info">
+  <div class="info-item">
+    <button class="info-button"
+            onclick="toggleInfo('boxEmail'); setActiveButton(this)">
+      📧 Email
+    </button>
+    <div class="info-box" id="boxEmail">senanurazman@gmail.com</div>
+  </div>
+
+  <div class="info-item">
+    <button class="info-button"
+            onclick="toggleInfo('boxPhone'); setActiveButton(this)">
+      📞 Telefon
+    </button>
+    <div class="info-box" id="boxPhone">+90 530 399 0958</div>
+  </div>
+
+  <div class="info-item">
+    <button class="info-button"
+            onclick="toggleInfo('boxLoc'); setActiveButton(this)">
+      📍 Konum
+    </button>
+    <div class="info-box" id="boxLoc">İstanbul, Türkiye</div>
+  </div>
+</section>
+
+
+        
+        <section class="works">
+  <h2 class="works-title">WORKS</h2>
+
+  <div class="works-controls">
+    <input id="projectSearch" class="works-search" type="text" placeholder="Proje ara (ör. maket, pafta, çizim)">
+
+    <div class="tags">
+      <button class="tag-btn is-active" data-tag="all" onclick="setActiveTag(this)">Hepsi</button>
+      <button class="tag-btn" data-tag="maket" onclick="setActiveTag(this)">Maket</button>
+      <button class="tag-btn" data-tag="pafta" onclick="setActiveTag(this)">Pafta</button>
+      <button class="tag-btn" data-tag="çizim" onclick="setActiveTag(this)">Çizim</button>
+    </div>
+  </div>
+
+  <div class="project-grid">
+    <a class="project-card" href="proje1.html" data-tags="maket,pafta,çizim">
+      <div class="project-thumb"></div>
+      <div class="project-meta">
+        <div class="project-name">Doğa ile Ahenk</div>
+        <div class="project-tags">maket • pafta • çizim</div>
+      </div>
+    </a>
+
+    <a class="project-card" href="proje2.html" data-tags="maket,pafta,çizim">
+      <div class="project-thumb alt"></div>
+      <div class="project-meta">
+        <div class="project-name">Katmanlı Geçiş</div>
+        <div class="project-tags">maket • pafta • çizim</div>
+      </div>
+    </a>
+    <a class="project-card" href="proje3.html"
+   data-tags="kentsel,analiz,plan,kesit,render,konsept,pafta,diagram,şehir,çevre,site">
+  <div class="project-thumb"
+       style="background-image: url('images/proje3-thumb.jpg');">
+  </div>
+
+  <div class="project-meta">
+    <div class="project-name">Proje 3 Başlık</div>
+    <div class="project-tags">kentsel • analiz • plan • kesit</div>
+  </div>
+</a>
+
+
+
+  </div>
+
+
+</section>
+
+
+    </div>
+
+    <script src="script.js" defer></script>
+
+
+
+
+
+
+
+
+</body>
+</html>
